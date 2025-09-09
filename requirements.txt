@@ -5,6 +5,5 @@ redis[async]
 SQLAlchemy
 asyncpg
 
-# uvicorn
 hypercorn
 pydantic[email]

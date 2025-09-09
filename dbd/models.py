@@ -2,22 +2,14 @@ from datetime import datetime
 
 from sqlalchemy import(
     BigInteger,
-    Boolean,
     Column,
     DateTime,
-    Float,
-    ForeignKey,
     Index,
-    Integer,
-    JSON,
     String,
-    Text,
     TIMESTAMP,
     VARCHAR,
 )
-from sqlalchemy.orm import Mapped, declarative_base, mapped_column, relationship
-from sqlalchemy.sql import func, text
-from sqlalchemy.types import DECIMAL
+from sqlalchemy.orm import declarative_base
 
 Base = declarative_base()
 
